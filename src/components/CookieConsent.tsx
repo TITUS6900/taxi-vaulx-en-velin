@@ -45,7 +45,7 @@ export default function CookieConsent() {
           <button
             type="button"
             onClick={() => choose("accepted")}
-            className="flex-1 rounded-xl bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-[#0088FF]/25 transition hover:brightness-110 sm:flex-none"
+            className="flex-1 rounded-xl bg-gradient-to-r from-[#00C6FF] to-[#0052D4] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-cyan-500/25 transition hover:brightness-110 sm:flex-none"
           >
             Tout accepter
           </button>

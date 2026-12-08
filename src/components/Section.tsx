@@ -16,7 +16,7 @@ export default function Section({
     >
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         {title ? (
-          <h2 className="mb-6 bg-gradient-to-b from-white to-[#B0B5BA] bg-clip-text text-2xl font-bold tracking-tight text-transparent">
+          <h2 className="mb-6 bg-gradient-to-b from-white via-slate-100 to-[#9CA3AF] bg-clip-text text-2xl font-bold tracking-tight text-transparent">
             {title}
           </h2>
         ) : null}

@@ -75,7 +75,7 @@ export default function Footer() {
             <div className="mt-4 flex flex-wrap gap-2">
               <a
                 href={BUSINESS.phoneHref}
-                className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] px-3.5 py-2 text-xs font-bold text-white shadow-lg shadow-[#0088FF]/25"
+                className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#00C6FF] to-[#0052D4] px-3.5 py-2 text-xs font-bold text-white shadow-lg shadow-cyan-500/25"
               >
                 <PhoneIcon className="h-3.5 w-3.5" />
                 {BUSINESS.phoneDisplay}
@@ -84,7 +84,7 @@ export default function Footer() {
                 href={BUSINESS.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full bg-[#25D366] px-3.5 py-2 text-xs font-bold text-white"
+                className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white"
               >
                 <WhatsAppIcon className="h-3.5 w-3.5" />
                 WhatsApp

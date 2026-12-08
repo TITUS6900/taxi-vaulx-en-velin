@@ -8,14 +8,24 @@ export default function CTASection({
   subtitle?: string;
 }) {
   return (
-    <section className="bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF]">
-      <div className="mx-auto max-w-6xl px-4 py-12 text-center sm:px-6">
-        <h2 className="text-2xl font-extrabold text-white sm:text-3xl">{title}</h2>
-        <p className="mx-auto mt-3 max-w-xl text-white/90">{subtitle}</p>
+    <section className="relative overflow-hidden border-t border-slate-800 bg-[#0B101D]">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 60% 80% at 50% 100%, rgba(0,198,255,0.14), transparent 70%)",
+        }}
+      />
+      <div className="relative mx-auto max-w-6xl px-4 py-12 text-center sm:px-6">
+        <h2 className="bg-gradient-to-b from-white via-slate-100 to-[#9CA3AF] bg-clip-text text-2xl font-extrabold text-transparent sm:text-3xl">
+          {title}
+        </h2>
+        <p className="mx-auto mt-3 max-w-xl text-slate-300">{subtitle}</p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <a
             href={BUSINESS.phoneHref}
-            className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-[#0052D4] shadow-sm transition hover:bg-white/90"
+            className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#00C6FF] to-[#0052D4] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 transition hover:brightness-110"
           >
             Appeler {BUSINESS.phoneDisplay}
           </a>
@@ -23,7 +33,7 @@ export default function CTASection({
             href={BUSINESS.whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:opacity-90"
+            className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-500"
           >
             Réserver sur WhatsApp
           </a>

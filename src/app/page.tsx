@@ -58,9 +58,9 @@ export default function Home() {
         <div className="grid gap-6 md:grid-cols-3">
           <Link
             href="/taxi-conventionne-cpam-vaulx-en-velin"
-            className="rounded-2xl border border-border-subtle bg-surface p-6 transition hover:border-[#0088FF]"
+            className="rounded-2xl border border-border-subtle bg-surface p-6 transition hover:border-cyan-500/40"
           >
-            <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] text-white shadow-lg shadow-[#0088FF]/25">
+            <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-[#00C6FF] to-[#0052D4] text-white shadow-lg shadow-cyan-500/25">
               <MedicalCrossIcon className="h-5 w-5" />
             </div>
             <h3 className="text-lg font-bold text-white">Taxi conventionné CPAM</h3>
@@ -73,9 +73,9 @@ export default function Home() {
 
           <Link
             href="/navette-aeroport-lyon-saint-exupery"
-            className="rounded-2xl border border-border-subtle bg-surface p-6 transition hover:border-[#0088FF]"
+            className="rounded-2xl border border-border-subtle bg-surface p-6 transition hover:border-cyan-500/40"
           >
-            <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] text-white shadow-lg shadow-[#0088FF]/25">
+            <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-[#00C6FF] to-[#0052D4] text-white shadow-lg shadow-cyan-500/25">
               <PlaneIcon className="h-5 w-5" />
             </div>
             <h3 className="text-lg font-bold text-white">Navette Aéroport Saint-Exupéry</h3>
@@ -87,9 +87,9 @@ export default function Home() {
 
           <Link
             href="/taxi-gares-lyon"
-            className="rounded-2xl border border-border-subtle bg-surface p-6 transition hover:border-[#0088FF]"
+            className="rounded-2xl border border-border-subtle bg-surface p-6 transition hover:border-cyan-500/40"
           >
-            <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] text-white shadow-lg shadow-[#0088FF]/25">
+            <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-[#00C6FF] to-[#0052D4] text-white shadow-lg shadow-cyan-500/25">
               <TrainIcon className="h-5 w-5" />
             </div>
             <h3 className="text-lg font-bold text-white">Gares de Lyon</h3>

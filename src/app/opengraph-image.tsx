@@ -22,7 +22,8 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           alignItems: "center",
-          background: "linear-gradient(135deg, #050811 0%, #0052D4 55%, #00C6FF 100%)",
+          background:
+            "radial-gradient(ellipse 80% 80% at 50% 30%, rgba(0,198,255,0.22), transparent 70%), linear-gradient(180deg, #060911 0%, #0B101D 100%)",
           fontFamily: "sans-serif",
         }}
       >
@@ -34,16 +35,16 @@ export default function Image() {
             borderRadius: "50%",
             overflow: "hidden",
             marginBottom: 32,
-            boxShadow: "0 8px 32px rgba(0,136,255,0.45)",
+            boxShadow: "0 0 48px rgba(0,198,255,0.45)",
           }}
         >
           <img src={logoSrc} width={180} height={180} alt="" style={{ objectFit: "cover" }} />
         </div>
         <div style={{ fontSize: 72, fontWeight: 800, color: "#ffffff" }}>{BUSINESS.name}</div>
-        <div style={{ display: "flex", fontSize: 30, color: "#e0f2fe", marginTop: 16 }}>
+        <div style={{ display: "flex", fontSize: 30, color: "#67e8f9", marginTop: 16 }}>
           {`Taxi Vaulx-en-Velin · Licence Lyon ${BUSINESS.license}`}
         </div>
-        <div style={{ display: "flex", fontSize: 26, color: "#e0f2fe", marginTop: 8 }}>
+        <div style={{ display: "flex", fontSize: 26, color: "#94a3b8", marginTop: 8 }}>
           CPAM · Gares de Lyon · Aéroport Saint-Exupéry · 24h/24
         </div>
       </div>

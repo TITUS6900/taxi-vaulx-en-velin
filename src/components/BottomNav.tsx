@@ -45,7 +45,7 @@ export default function BottomNav() {
         <div className="relative flex flex-col items-center justify-end">
           <a
             href={BUSINESS.phoneHref}
-            className="absolute -top-7 inline-flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-[#0052D4] via-[#0088FF] to-[#00C6FF] text-white shadow-lg shadow-[#0088FF]/40 ring-4 ring-surface transition active:scale-95"
+            className="absolute -top-7 inline-flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-[#00C6FF] to-[#0052D4] text-white shadow-lg shadow-cyan-500/40 ring-4 ring-surface transition active:scale-95"
             aria-label="Appeler IJF Taxi"
           >
             <PhoneIcon className="h-6 w-6" />

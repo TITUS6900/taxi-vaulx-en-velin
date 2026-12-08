@@ -19,7 +19,7 @@ export default function Header() {
           type="button"
           onClick={toggle}
           aria-label="Ouvrir le menu"
-          className="inline-flex shrink-0 items-center justify-center rounded-full border border-border-subtle p-2.5 text-foreground/80 transition hover:border-[#0088FF] hover:text-[#00C6FF]"
+          className="inline-flex shrink-0 items-center justify-center rounded-full border border-border-subtle p-2.5 text-foreground/80 transition hover:border-cyan-500/40 hover:text-[#00C6FF]"
         >
           <MenuIcon className="h-5 w-5" />
         </button>

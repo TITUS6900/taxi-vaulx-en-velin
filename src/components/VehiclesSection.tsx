@@ -28,7 +28,7 @@ export default function VehiclesSection({ muted = false }: { muted?: boolean }) 
       <div className="grid gap-6 sm:grid-cols-2">
         {VEHICLES.map((vehicle) => (
           <div key={vehicle.title} className="rounded-2xl border border-border-subtle bg-surface p-6">
-            <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] text-white shadow-lg shadow-[#0088FF]/25">
+            <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-r from-[#00C6FF] to-[#0052D4] text-white shadow-lg shadow-cyan-500/25">
               <UsersIcon className="h-6 w-6" />
             </div>
             <h3 className="text-base font-bold text-white">{vehicle.title}</h3>

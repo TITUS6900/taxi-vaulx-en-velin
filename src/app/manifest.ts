@@ -9,8 +9,8 @@ export default function manifest(): MetadataRoute.Manifest {
       "Réservez votre taxi à Vaulx-en-Velin : transport médical CPAM, gares de Lyon et aéroport Lyon-Saint Exupéry, 24h/24 et 7j/7.",
     start_url: "/",
     display: "standalone",
-    background_color: "#050811",
-    theme_color: "#050811",
+    background_color: "#060911",
+    theme_color: "#060911",
     lang: "fr",
     icons: [
       {

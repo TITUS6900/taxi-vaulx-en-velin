@@ -65,7 +65,7 @@ export default function NavDrawer() {
           <div className="grid grid-cols-3 gap-2.5">
             <a
               href={BUSINESS.phoneHref}
-              className="flex flex-col items-center gap-1.5 rounded-xl bg-gradient-to-br from-[#0052D4] via-[#0088FF] to-[#00C6FF] py-3 text-xs font-bold text-white shadow-lg shadow-[#0088FF]/25"
+              className="flex flex-col items-center gap-1.5 rounded-xl bg-gradient-to-br from-[#00C6FF] to-[#0052D4] py-3 text-xs font-bold text-white shadow-lg shadow-cyan-500/25"
             >
               <PhoneIcon className="h-5 w-5" /> Appeler
             </a>
@@ -73,7 +73,7 @@ export default function NavDrawer() {
               href={BUSINESS.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col items-center gap-1.5 rounded-xl bg-[#25D366] py-3 text-xs font-bold text-white"
+              className="flex flex-col items-center gap-1.5 rounded-xl bg-emerald-600 py-3 text-xs font-bold text-white"
             >
               <WhatsAppIcon className="h-5 w-5" /> WhatsApp
             </a>

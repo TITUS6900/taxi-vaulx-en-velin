@@ -56,7 +56,7 @@ export default function Page() {
             <div className="mt-4 flex flex-wrap gap-2.5">
               <a
                 href={BUSINESS.phoneHref}
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#0052D4] via-[#0088FF] to-[#00C6FF] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-[#0088FF]/25"
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#00C6FF] to-[#0052D4] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-cyan-500/25"
               >
                 <PhoneIcon className="h-4 w-4" />
                 {BUSINESS.phoneDisplay}

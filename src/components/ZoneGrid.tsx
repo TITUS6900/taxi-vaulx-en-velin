@@ -9,7 +9,7 @@ export default function ZoneGrid({ items = communes }: { items?: Commune[] }) {
         <Link
           key={commune.slug}
           href={`/taxi-${commune.slug}`}
-          className="flex items-start gap-2.5 rounded-xl border border-border-subtle bg-surface px-4 py-3 transition hover:border-[#0088FF]"
+          className="flex items-start gap-2.5 rounded-xl border border-border-subtle bg-surface px-4 py-3 transition hover:border-cyan-500/40"
         >
           <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-medical-light text-[#00C6FF]">
             <MapPinIcon className="h-4 w-4" />

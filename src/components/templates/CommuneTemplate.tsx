@@ -58,7 +58,7 @@ export default function CommuneTemplate({ commune }: { commune: Commune }) {
         <div className="grid gap-4 sm:grid-cols-3">
           <Link
             href="/taxi-conventionne-cpam-vaulx-en-velin"
-            className="rounded-2xl border border-border-subtle bg-surface p-5 transition hover:border-[#0088FF]"
+            className="rounded-2xl border border-border-subtle bg-surface p-5 transition hover:border-cyan-500/40"
           >
             <h3 className="text-base font-bold text-white">Transport médical CPAM</h3>
             <p className="mt-2 text-sm text-foreground/70">
@@ -68,7 +68,7 @@ export default function CommuneTemplate({ commune }: { commune: Commune }) {
           </Link>
           <Link
             href="/navette-aeroport-lyon-saint-exupery"
-            className="rounded-2xl border border-border-subtle bg-surface p-5 transition hover:border-[#0088FF]"
+            className="rounded-2xl border border-border-subtle bg-surface p-5 transition hover:border-cyan-500/40"
           >
             <h3 className="text-base font-bold text-white">Aéroport Saint-Exupéry</h3>
             <p className="mt-2 text-sm text-foreground/70">
@@ -77,7 +77,7 @@ export default function CommuneTemplate({ commune }: { commune: Commune }) {
           </Link>
           <Link
             href="/taxi-gares-lyon"
-            className="rounded-2xl border border-border-subtle bg-surface p-5 transition hover:border-[#0088FF]"
+            className="rounded-2xl border border-border-subtle bg-surface p-5 transition hover:border-cyan-500/40"
           >
             <h3 className="text-base font-bold text-white">Gares de Lyon</h3>
             <p className="mt-2 text-sm text-foreground/70">
@@ -141,7 +141,7 @@ export default function CommuneTemplate({ commune }: { commune: Commune }) {
               <Link
                 key={neighbor.slug}
                 href={`/taxi-${neighbor.slug}`}
-                className="flex items-center gap-2 rounded-xl border border-border-subtle bg-surface px-4 py-3 text-sm font-medium text-foreground/80 transition hover:border-[#0088FF]"
+                className="flex items-center gap-2 rounded-xl border border-border-subtle bg-surface px-4 py-3 text-sm font-medium text-foreground/80 transition hover:border-cyan-500/40"
               >
                 <MapPinIcon className="h-4 w-4 shrink-0 text-[#00C6FF]" />
                 {neighbor.name}
