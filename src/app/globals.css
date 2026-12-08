@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050811;
+  --foreground: #ffffff;
+  --brand: #0088ff;
+  --brand-dark: #0052d4;
+  --brand-light: #00c6ff;
+  --medical: #00c6ff;
+  --medical-light: rgba(0, 136, 255, 0.14);
+  --surface: rgba(15, 23, 42, 0.8);
+  --surface-muted: rgba(15, 23, 42, 0.55);
+  --border-subtle: #1e293b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-light: var(--brand-light);
+  --color-medical: var(--medical);
+  --color-medical-light: var(--medical-light);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border-subtle: var(--border-subtle);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Safe-area padding for the fixed bottom app navigation on notched phones */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Reserve space so the fixed bottom nav (+ its raised call button) never
+   covers content on mobile */
+.pb-quickbar {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .pb-quickbar {
+    padding-bottom: 0;
+  }
+}
+
+/* Cookie banner sits above the fixed bottom nav on mobile, flush to the
+   viewport bottom on desktop (no bottom nav there) */
+.cookie-banner-offset {
+  bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .cookie-banner-offset {
+    bottom: 0;
+  }
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}

@@ -1,0 +1,107 @@
+{
+  "name": "IJF Taxi",
+  "url": "https://taxi-vaulx-en-velin.fr",
+  "description": "Taxi à Vaulx-en-Velin (69120), licence Lyon N°202. Transport médical conventionné CPAM, transferts gares de Lyon et aéroport Lyon-Saint Exupéry, déplacements professionnels et longue distance. Disponible 24h/24, 7j/7.",
+  "telephone": "+33601560521",
+  "areaServed": "Vaulx-en-Velin, Est lyonnais et Côtière de l'Ain (Métropole de Lyon, Rhône, Ain)",
+  "services": [
+    {
+      "name": "Taxi conventionné CPAM à Vaulx-en-Velin",
+      "description": "Transport assis de patients sur prescription médicale vers le Médipôle Lyon-Villeurbanne, les hôpitaux de l'Est (HCL) et la clinique du Tonkin, avec prise en charge CPAM.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-conventionne-cpam-vaulx-en-velin",
+      "category": "Transport médical",
+      "areaServed": "Vaulx-en-Velin et Métropole de Lyon"
+    },
+    {
+      "name": "Navette Aéroport Lyon-Saint Exupéry",
+      "description": "Transfert en taxi entre Vaulx-en-Velin et l'aéroport Lyon-Saint Exupéry en 15 à 20 minutes, réservation à l'avance recommandée.",
+      "url": "https://taxi-vaulx-en-velin.fr/navette-aeroport-lyon-saint-exupery",
+      "category": "Transfert aéroport",
+      "areaServed": "Aéroport Lyon-Saint Exupéry"
+    },
+    {
+      "name": "Taxi Gares de Lyon",
+      "description": "Transfert en taxi vers la gare de Lyon Part-Dieu, la gare de Lyon Perrache et la gare TGV de l'aéroport Saint-Exupéry.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-gares-lyon",
+      "category": "Transfert gare",
+      "areaServed": "Lyon Part-Dieu, Lyon Perrache, Gare TGV Saint-Exupéry"
+    },
+    {
+      "name": "Taxi Décines-Charpieu",
+      "description": "Taxi vers Groupama Stadium, LDLC Arena et le quartier du Grand Large.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-decines-charpieu",
+      "category": "Zone desservie",
+      "areaServed": "Décines-Charpieu"
+    },
+    {
+      "name": "Taxi Meyzieu",
+      "description": "Taxi vers Meyzieu ZI, le terminus du tramway T3 et la gare Rhônexpress.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-meyzieu",
+      "category": "Zone desservie",
+      "areaServed": "Meyzieu"
+    },
+    {
+      "name": "Taxi Rillieux-la-Pape",
+      "description": "Taxi vers le Plateau Nord, les quartiers de Crépieux et Sermenaz.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-rillieux-la-pape",
+      "category": "Zone desservie",
+      "areaServed": "Rillieux-la-Pape"
+    },
+    {
+      "name": "Taxi Jonage",
+      "description": "Taxi vers le canal de Jonage et le Grand Parc de Miribel-Jonage.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-jonage",
+      "category": "Zone desservie",
+      "areaServed": "Jonage"
+    },
+    {
+      "name": "Taxi Neyron",
+      "description": "Taxi vers Bas et Haut Neyron, Porte de la Côtière.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-neyron",
+      "category": "Zone desservie",
+      "areaServed": "Neyron"
+    },
+    {
+      "name": "Taxi Miribel",
+      "description": "Taxi vers le centre-ville de Miribel, Les Échets, le Mas Rillier et la gare TER.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-miribel",
+      "category": "Zone desservie",
+      "areaServed": "Miribel"
+    },
+    {
+      "name": "Taxi Saint-Maurice-de-Beynost",
+      "description": "Taxi vers la Côtière de l'Ain et la gare TER de Saint-Maurice-de-Beynost - Beynost.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-saint-maurice-de-beynost",
+      "category": "Zone desservie",
+      "areaServed": "Saint-Maurice-de-Beynost"
+    },
+    {
+      "name": "Taxi Beynost",
+      "description": "Taxi vers la zone commerciale Beynost 2, la gare TER et l'axe A42.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-beynost",
+      "category": "Zone desservie",
+      "areaServed": "Beynost"
+    },
+    {
+      "name": "Taxi Chassieu",
+      "description": "Taxi vers la zone industrielle de Mi-Plaine, Eurexpo Lyon et le golf de Chassieu.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-chassieu",
+      "category": "Zone desservie",
+      "areaServed": "Chassieu"
+    },
+    {
+      "name": "Taxi Genas",
+      "description": "Taxi vers les quartiers d'Azieu et de Vurey, à proximité immédiate d'Eurexpo et de l'aéroport Saint-Exupéry.",
+      "url": "https://taxi-vaulx-en-velin.fr/taxi-genas",
+      "category": "Zone desservie",
+      "areaServed": "Genas"
+    },
+    {
+      "name": "Réservation (téléphone / WhatsApp)",
+      "description": "Réservation d'un taxi par téléphone ou WhatsApp ; aucun formulaire de réservation en ligne ni adresse e-mail publiée en clair (contact e-mail via bouton d'action).",
+      "url": "https://taxi-vaulx-en-velin.fr/",
+      "category": "Réservation",
+      "areaServed": "Vaulx-en-Velin et Métropole de Lyon"
+    }
+  ]
+}
