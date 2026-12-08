@@ -45,15 +45,34 @@ export const metadata: Metadata = {
   formatDetection: {
     telephone: true,
   },
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/apple-icon.png",
+  },
   openGraph: {
-    siteName: BUSINESS.name,
-    locale: "fr_FR",
     type: "website",
-    images: [{ url: `${BUSINESS.domain}/logo.jpg`, width: 1671, height: 941, alt: BUSINESS.name }],
+    locale: "fr_FR",
+    url: BUSINESS.domain,
+    siteName: "IJF Taxi Vaulx-en-Velin",
+    title: "IJF Taxi Vaulx-en-Velin — Chauffeur Taxi 24h/7j & Aéroport",
+    description:
+      "Taxi conventionné CPAM à Vaulx-en-Velin (Licence Lyon N°202). Navettes Aéroport Lyon Saint-Exupéry, gares Part-Dieu/Perrache et toutes distances 24h/7j.",
+    images: [
+      {
+        url: `${BUSINESS.domain}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: "Logo IJF Taxi Vaulx-en-Velin",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
-    images: [`${BUSINESS.domain}/logo.jpg`],
+    card: "summary_large_image",
+    title: "IJF Taxi Vaulx-en-Velin — Chauffeur Taxi 24h/7j & Aéroport",
+    description:
+      "Taxi conventionné CPAM à Vaulx-en-Velin (Licence Lyon N°202). Navettes Aéroport Lyon Saint-Exupéry, gares Part-Dieu/Perrache et toutes distances 24h/7j.",
+    images: [`${BUSINESS.domain}/og-image.jpg`],
   },
 };
 

@@ -17,6 +17,9 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Taxi à Vaulx-en-Velin (69120) : transport conventionné CPAM, gares de Lyon et aéroport Saint-Exupéry. Licence Lyon N°202, disponible 24h/24. Appelez-nous !",
   path: "/",
+  ogTitle: "IJF Taxi Vaulx-en-Velin — Chauffeur Taxi 24h/7j & Aéroport",
+  ogDescription:
+    "Taxi conventionné CPAM à Vaulx-en-Velin (Licence Lyon N°202). Navettes Aéroport Lyon Saint-Exupéry, gares Part-Dieu/Perrache et toutes distances 24h/7j.",
 });
 
 const QUARTIERS = [
